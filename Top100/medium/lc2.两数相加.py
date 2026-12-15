@@ -51,6 +51,11 @@ class Solution:
 
         时间复杂度: O(max(m, n))，其中 m、n 分别为两条链表的长度
         空间复杂度: O(1)（不计返回结果链表所占空间）
+
+        sdx注意：
+        【1】%是整除， // 是取余
+
+
         """
         # dummy:哑节点；curry：指针，表示当前节点
         dummy = ListNode(0)
