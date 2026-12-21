@@ -62,8 +62,10 @@ class Solution:
                 return mid
 
             # 情况一：左半边 [left, mid] 是有序的
+            # 注意这里必须加等号，不然会漏情况
             if nums[left] <= nums[mid]:
                 # target 恰好落在左半边这个有序区间内
+                # 因为前面已经单独判断了target==nums[mid]，所以and后面不用加等号
                 if nums[left] <= target < nums[mid]:
                     right = mid - 1
                 else:
@@ -78,6 +80,8 @@ class Solution:
 
         # 没找到
         return -1
+
+
 
 
 if __name__ == "__main__":
