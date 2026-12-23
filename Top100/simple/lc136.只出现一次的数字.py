@@ -50,7 +50,7 @@ class Solution:
             result ^= num
         return result
 
-        #利用map（时间空间都是O(n)）
+        #利用map（时间空间都是O(n)）————hashmap 也属于哈希查找。哈希：hastset、hashmap。
         # dist = {}
         # for i in nums:
         #     dist[i] = dist.get(i, 0) + 1

@@ -74,7 +74,7 @@ class Solution:
 #         while curr + 1 in num_set:  # 只要 n+1 存在，就连续统计
 #             curr += 1
 #             curr_count += 1
-#         res = max(res, curr_count)
+#         res = max(res, curr_count) # 更新最大长度
 #     return res
 
 
